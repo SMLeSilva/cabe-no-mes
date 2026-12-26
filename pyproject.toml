@@ -1,0 +1,17 @@
+[project]
+name = "cabe-no-mes"
+version = "1.0.0"
+description = "Chat de uma loja fictícia que diz se uma compra cabe no mês, com servidor MCP próprio."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "google-genai>=1.50,<4",
+    "mcp>=1.30,<2",
+]
+
+[tool.vercel]
+entrypoint = "api.index:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
