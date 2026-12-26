@@ -1,0 +1,8 @@
+[
+  {"id": "fone", "nome": "Fone sem fio", "preco": 189.9, "apelidos": ["fone"]},
+  {"id": "cafeteira", "nome": "Cafeteira", "preco": 349.9, "apelidos": ["cafeteira"]},
+  {"id": "fritadeira", "nome": "Fritadeira elétrica", "preco": 459.0, "apelidos": ["fritadeira", "air fryer", "airfryer"]},
+  {"id": "cadeira", "nome": "Cadeira de escritório", "preco": 899.0, "apelidos": ["cadeira"]},
+  {"id": "tv", "nome": "Smart TV 43\"", "preco": 2199.0, "apelidos": ["tv", "televisao"]},
+  {"id": "notebook", "nome": "Notebook", "preco": 3499.0, "apelidos": ["notebook"]}
+]
