@@ -2,6 +2,8 @@
 
 Chat dentro de uma loja fictícia que responde, na hora da compra: **isso cabe no meu mês?**
 
+**[Abrir o site](https://cabe-no-mes-three.vercel.app)**
+
 ![Tela da loja com o chat respondendo que a cadeira aperta o mês](docs/tela.png)
 
 O preço sozinho não diz se dá para comprar, e o saldo engana, porque ainda faltam aluguel, mercado e fatura. O chat compara o preço com o que sobra por mês e mostra a conta.
@@ -55,7 +57,7 @@ O corte de 50% é uma escolha deste projeto, não uma regra oficial.
 
 ## Servidor MCP
 
-O servidor fica em `/mcp`, no formato Streamable HTTP, sem login, porque os dados são fictícios e só há leitura. Para usar em outra IA compatível, adicione um servidor MCP do tipo HTTP com o endereço do site terminado em `/mcp`.
+O servidor fica em `/mcp`, no formato Streamable HTTP, sem login, porque os dados são fictícios e só há leitura. Para usar em outra IA compatível, adicione um servidor MCP do tipo HTTP com o endereço `https://cabe-no-mes-three.vercel.app/mcp`.
 
 O chat fala com o mesmo servidor pelo protocolo MCP, mas em memória, sem sair para a internet.
 
