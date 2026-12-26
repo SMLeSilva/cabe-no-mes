@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cabe no Mês | Aurora Casa</title>
+  <meta name="description" content="Loja fictícia com um chat que diz se a compra cabe no seu mês.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d4d3a'/><path d='M7 21h18M10 21a6 6 0 0 1 12 0M16 8v3M8 12l2 2M24 12l-2 2' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <p class="marca">Aurora Casa</p>
+    <p class="selo">Demonstração com dados fictícios</p>
+  </header>
+
+  <main>
+    <section class="loja" aria-labelledby="titulo-loja">
+      <h1 id="titulo-loja">Veja se cabe no mês antes de comprar</h1>
+      <p class="apoio">A cliente fictícia Marina recebe R$ 4.200,00 por mês. Escolha um produto e o chat compara o preço com o que sobra para ela.</p>
+      <ul id="produtos" class="produtos"></ul>
+    </section>
+
+    <section class="chat" aria-labelledby="titulo-chat">
+      <div class="chat-topo">
+        <h2 id="titulo-chat">Cabe no Mês</h2>
+        <button type="button" id="nova" class="discreto">Nova conversa</button>
+      </div>
+      <div id="mensagens" class="mensagens" role="log" aria-live="polite" tabindex="0" aria-label="Conversa"></div>
+      <form id="formulario" autocomplete="off">
+        <label for="pergunta" class="oculto">Sua pergunta</label>
+        <textarea id="pergunta" rows="1" maxlength="300" placeholder="Ex.: R$ 250 cabe?"></textarea>
+        <button type="submit" id="enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
